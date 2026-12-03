@@ -739,3 +739,47 @@ of the software, as described in the MIT License.
 Developed by **Code Structure Web Solutions**.
 
 Built to simplify your digital workspace.
+
+---
+
+## Compatibility and Testing
+
+**Last tested: December 3, 2026**
+
+### Verified Environment
+
+- macOS on Apple Silicon (ARM64)
+- Native GNU Bash 3.2.57
+- Direct script execution
+- Historical file creation dates spanning 2004–2026
+
+### Validated Functionality
+
+- Chronological year and month organization
+- Automatic directory creation
+- Non-destructive dry-run previews
+- Interactive confirmation and cancellation
+- Duplicate filename detection and overwrite prevention
+- Hidden file, directory, and symbolic link exclusion
+- Filenames containing spaces
+- Successful file movement and repeat execution
+
+### Known Limitations
+
+- Linux support is implemented but has not yet been independently validated.
+- Modification-date fallback requires additional testing.
+- The header may display "DRY RUN" during normal interactive
+  execution. Files are still moved only after explicit confirmation.
+- Destination paths may display redundant directory separators.
+- Duplicate detection is based on destination filename conflicts,
+  not file-content comparison.
+
+### Planned Improvements — v1.0.1
+
+- Improve execution mode labels.
+- Normalize displayed directory paths.
+- Clarify duplicate filename terminology.
+- Expand Linux compatibility testing.
+- Validate modification-date fallback.
+- Expand automated regression testing.
+
